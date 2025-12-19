@@ -1,0 +1,120 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* LAYOUT */
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* NAVBAR */
+.navbar-fixed {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* CONTENT */
+.content {
+  flex: 1;
+  padding: 20px;
+}
+/* Layout general */
+.app-layout {
+  min-height: 100vh;
+}
+
+/* Navbar fijo */
+.navbar-fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* Contenido debajo del navbar */
+.content {
+  padding-top: 60px; /* altura del navbar */
+}
+.badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+  display: inline-block;
+}
+
+/* Estados */
+.badge.PENDIENTE {
+  background: #f39c12;
+}
+
+.badge.PAGADO {
+  background: #3498db;
+}
+
+.badge.CONFIRMADA {
+  background: #27ae60;
+}
+
+.badge.CANCELADA {
+  background: #c0392b;
+}
+button {
+  transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+button {
+  transition: background-color 0.2s ease,
+              transform 0.1s ease,
+              box-shadow 0.1s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+.badge {
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+.badge:hover {
+  filter: brightness(1.05);
+  transform: scale(1.02);
+}.badge {
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+.badge:hover {
+  filter: brightness(1.05);
+  transform: scale(1.02);
+}
+
+
+

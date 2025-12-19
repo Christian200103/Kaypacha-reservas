@@ -1,0 +1,54 @@
+.hero {
+  height: calc(100vh - 60px); /* navbar */
+  background-image: url('https://picsum.photos/1600/900');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.overlay p {
+  font-size: 1.2rem;
+  max-width: 600px;
+}
+
+.btn {
+  margin-top: 24px;
+  padding: 12px 24px;
+  background: #e67e22;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  background: #cf711f;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .overlay h1 {
+    font-size: 2rem;
+  }
+
+  .overlay p {
+    font-size: 1rem;
+  }
+}

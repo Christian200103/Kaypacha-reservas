@@ -1,0 +1,122 @@
+/* Centrado total */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2c7be5, #5fa8ff);
+}
+
+/* Card */
+.login-card {
+  background: #fff;
+  width: 100%;
+  max-width: 380px;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Textos */
+.title {
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Campos */
+.field {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.field label {
+  font-size: 13px;
+  color: #444;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.field input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.field input:focus {
+  border-color: #2c7be5;
+}
+
+/* Botón login */
+.btn-login {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #2c7be5;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn-login:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Error */
+.error {
+  color: #e63946;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Divider */
+.divider {
+  margin: 20px 0;
+  position: relative;
+}
+
+.divider span {
+  background: #fff;
+  padding: 0 10px;
+  font-size: 13px;
+  color: #999;
+}
+
+.divider::before {
+  content: "";
+  height: 1px;
+  width: 100%;
+  background: #ddd;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  z-index: -1;
+}
+
+/* Botón crear cuenta */
+.btn-register {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #2c7be5;
+  background: transparent;
+  color: #2c7be5;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn-register:hover {
+  background: #2c7be5;
+  color: white;
+}

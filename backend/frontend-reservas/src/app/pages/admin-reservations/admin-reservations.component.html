@@ -1,0 +1,94 @@
+<!-- Bootstrap -->
+<link
+  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+  rel="stylesheet"
+/>
+
+<!-- Font Awesome -->
+<link
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  rel="stylesheet"
+/>
+<div class="container py-5">
+  <h2 class="mb-4 text-center">Panel Admin – Reservas</h2>
+
+  <ng-container *ngIf="reservations.length > 0; else sinReservas">
+
+    <div class="table-responsive shadow rounded">
+      <table class="table table-striped table-hover align-middle mb-0">
+
+        <thead class="table-dark">
+          <tr>
+            <th>ID</th>
+            <th>Usuario</th>
+            <th>Habitación</th>
+            <th>Fechas</th>
+            <th>Total</th>
+            <th>Estado</th>
+            <th class="text-center">Acciones</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let r of reservations">
+
+            <td>{{ r.id }}</td>
+
+            <td>{{ r.user?.email }}</td>
+
+            <td>{{ r.room?.nombre }}</td>
+
+            <td>
+              {{ r.fechaInicio }} <br>
+              <small class="text-muted">→ {{ r.fechaFin }}</small>
+            </td>
+
+            <td>
+              <strong>S/ {{ r.total }}</strong>
+            </td>
+
+            <td>
+              <span
+                class="badge"
+                [ngClass]="{
+                  'bg-warning text-dark': r.estado === 'PENDIENTE',
+                  'bg-success': r.estado === 'CONFIRMADA',
+                  'bg-danger': r.estado === 'CANCELADA'
+                }"
+              >
+                {{ r.estado }}
+              </span>
+            </td>
+
+            <td class="text-center">
+
+              <button
+                *ngIf="r.estado === 'PENDIENTE'"
+                class="btn btn-sm btn-success me-1"
+                (click)="confirmar(r.id)"
+              >
+                Confirmar
+              </button>
+
+              <button
+                *ngIf="r.estado === 'PENDIENTE' || r.estado === 'CONFIRMADA'"
+                class="btn btn-sm btn-danger"
+                (click)="cancelar(r.id)"
+              >
+                Cancelar
+              </button>
+
+            </td>
+          </tr>
+        </tbody>
+
+      </table>
+    </div>
+  </ng-container>
+
+  <ng-template #sinReservas>
+    <div class="alert alert-info text-center">
+      No hay reservas registradas
+    </div>
+  </ng-template>
+</div>

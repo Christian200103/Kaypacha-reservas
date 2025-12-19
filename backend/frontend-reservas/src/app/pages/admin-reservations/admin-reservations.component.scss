@@ -1,0 +1,15 @@
+table {
+  border-collapse: collapse;
+}
+
+thead tr {
+  background: #f4f6f8;
+}
+
+tbody tr:hover {
+  background: #fafafa;
+}
+
+td, th {
+  padding: 10px;
+}
